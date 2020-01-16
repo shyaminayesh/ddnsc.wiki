@@ -1,3 +1,5 @@
 Providers
   - [CloudFlare](CloudFlare)
-  - Dynu
+  - [DuckDNS](DuckDNS)
+  - [Dynu](Dynu)
+  - [LuaDNS](LuaDNS)
