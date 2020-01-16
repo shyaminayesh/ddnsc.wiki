@@ -1,3 +1,3 @@
 Providers
-  - (CloudFlare)[CloudFlare]
+  - [CloudFlare](CloudFlare)
   - Dynu
